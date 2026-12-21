@@ -13,7 +13,7 @@
 ### 📱 Apps en producción
 
 **Desarrolladas desde cero**
-- **[PescaREC](https://play.google.com/store/apps/details?id=com.toools.pescarec)** (50K+ descargas): lideré el desarrollo Android completo. Gestión de licencias y declaraciones de pesca recreativa.
+- **[PescaREC](https://play.google.com/store/apps/details?id=com.toools.pescarec)** (50K+ descargas): única desarrolladora Android, construí la app desde cero. Gestión de licencias y declaraciones de pesca recreativa.
 - **[Smart Guardian](https://play.google.com/store/apps/details?id=com.toools.smartguardian)**: seguridad personal con alertas de emergencia y localización GPS.
 - **[Ríos de Luz](https://play.google.com/store/apps/details?id=com.tools.riosdeluzva)**: turismo en Valladolid con mapas, navegación GPS y pagos.
 - **[Ayuntamiento de Reinosa](https://play.google.com/store/apps/details?id=com.reinosa)**: información turística, servicios públicos y eventos locales.
