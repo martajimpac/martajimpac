@@ -19,7 +19,7 @@
 - **[Ayuntamiento de Reinosa](https://play.google.com/store/apps/details?id=com.reinosa)**: información turística, servicios públicos y eventos locales.
 - **[IERP Fichajes](https://play.google.com/store/apps/details?id=com.toools.ierpfichajes)**: control horario de empleados con fichaje en tiempo real.
 - **[iERP Casa](https://play.google.com/store/apps/details?id=com.toools.ierphome)**: información de la comunidad y reserva de zonas comunes.
-- **Valladolid Now**: proyecto digital municipal y empresarial (retirada de Google Play).
+- **Valladolid Now**: ayudas y prestaciones públicas personalizadas según el perfil del usuario (edad, sexo…) (retirada de Google Play).
 
 **Rediseño, nuevas funcionalidades y mantenimiento**
 FFCV (500K+) · RFEBM (100K+) · RFET · iSquad · Radio Marca Valladolid · FERugby · y más
