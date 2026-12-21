@@ -16,7 +16,7 @@
 - **[PescaREC](https://play.google.com/store/apps/details?id=com.toools.pescarec)** (50K+ descargas): lideré el desarrollo Android completo. Gestión de licencias y declaraciones de pesca recreativa.
 - **[Smart Guardian](https://play.google.com/store/apps/details?id=com.toools.smartguardian)**: seguridad personal con alertas de emergencia y localización GPS.
 - **[Ríos de Luz](https://play.google.com/store/apps/details?id=com.tools.riosdeluzva)**: turismo en Valladolid con mapas, navegación GPS y pagos.
-- Ayuntamiento de Reinosa · IERP Fichajes · iERP Casa · Valladolid Now
+- Ayuntamiento de Reinosa · IERP Fichajes · iERP Casa · Valladolid Now (retirada de Google Play)
 
 **Rediseño, nuevas funcionalidades y mantenimiento**
 FFCV (500K+) · RFEBM (100K+) · RFET · iSquad · Radio Marca Valladolid · FERugby · y más
